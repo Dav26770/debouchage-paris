@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <title>Contact & devis | Débouchage Paris</title>
+  <meta name="description" content="Contactez Débouchage Paris pour un devis rapide ou une intervention d'urgence à Paris 4e (Marais) et tout Paris. Appelez le 06 52 23 84 47 — disponible 24h/24, 7j/7.">
+  <link rel="canonical" href="https://[DOMAINE]/contact.html">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#FAFAF8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script src="assets/js/main.js" defer></script>
+  <style>
+    body.page-contact .contact-wrap {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: clamp(40px, 6vw, 80px);
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      body.page-contact .contact-wrap {
+        grid-template-columns: 1fr;
+      }
+    }
+    body.page-contact .contact-aside {
+      display: grid;
+      gap: clamp(36px, 5vw, 56px);
+    }
+    body.page-contact .hours-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      overflow: hidden;
+    }
+    body.page-contact .hours-item {
+      background: var(--bg);
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: .9rem;
+    }
+    body.page-contact .hours-item .day {
+      font-family: var(--font-head);
+      font-weight: 600;
+      color: var(--ink);
+    }
+    body.page-contact .hours-item .time {
+      color: var(--muted);
+      font-size: .86rem;
+    }
+    body.page-contact .hours-item .time.accent-hours {
+      color: var(--accent);
+      font-weight: 600;
+      font-family: var(--font-head);
+    }
+    body.page-contact .tel-block {
+      border: 1px solid var(--line);
+      border-radius: var(--r-md);
+      padding: clamp(24px, 3vw, 36px);
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    body.page-contact .tel-num {
+      font-family: var(--font-head);
+      font-weight: 800;
+      font-size: clamp(1.7rem, 3.5vw, 2.4rem);
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      line-height: 1;
+    }
+    body.page-contact .tel-num a {
+      color: var(--ink);
+    }
+    body.page-contact .tel-num a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    body.page-contact .service-links {
+      display: grid;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    body.page-contact .service-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: .9rem;
+      color: var(--muted);
+      transition: color .2s;
+    }
+    body.page-contact .service-links a:hover {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    body.page-contact .service-links svg {
+      width: 14px;
+      height: 14px;
+      color: var(--accent);
+      flex: none;
+      transition: transform .2s;
+    }
+    body.page-contact .service-links a:hover svg {
+      transform: translateX(3px);
+    }
+  </style>
+</head>
+<body class="page-contact">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Débouchage Paris — accueil">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#16181A"/><path d="M11 7v8a5 5 0 0 0 10 0V7" fill="none" stroke="#8A3B3B" stroke-width="2" stroke-linecap="round"/><path d="M16 20v5" fill="none" stroke="#FAFAF8" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="25" r="1.6" fill="#8A3B3B"/></svg>
+        <span>Débouchage Paris<small>Paris 4e · Marais</small></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigation principale">
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="nos-services.html">Services</a></li>
+          <li><a href="debouchage-canalisation.html">Canalisation</a></li>
+          <li><a href="debouchage-wc.html">WC &amp; sanitaires</a></li>
+          <li><a href="hydrocurage-curage.html">Hydrocurage</a></li>
+          <li><a href="urgence-24h.html">Urgence</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="zones-intervention.html">Zones</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+          <li class="nav-cta-mobile"><a href="tel:0652238447" class="btn btn-primary btn-block">Appeler le 06 52 23 84 47</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <a href="tel:0652238447" class="btn btn-call btn-call-header">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+          06 52 23 84 47
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Breadcrumb -->
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Fil d'ariane">
+        <ol>
+          <li><a href="index.html">Accueil</a></li>
+          <li><span aria-current="page">Contact &amp; devis</span></li>
+        </ol>
+      </nav>
+    </div>
+
+    <!-- Page hero -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="page-hero reveal">
+          <span class="kicker">Nous contacter</span>
+          <h1>Contact &amp; devis</h1>
+          <p class="lead">Une urgence, un devis, une question ? Appelez directement ou envoyez-nous un message — nous répondons en moins de 30 minutes.</p>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hr">
+
+    <!-- Bloc téléphone urgence -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="contact-wrap">
+
+          <!-- Colonne info / coordonnées -->
+          <div class="contact-aside">
+
+            <!-- Téléphone -->
+            <div class="tel-block reveal">
+              <span class="kicker">Urgence 24h/24</span>
+              <div class="tel-num">
+                <a href="tel:0652238447">06 52 23 84 47</a>
+              </div>
+              <p style="margin:0;font-size:.94rem;">Disponible tous les jours, y compris les week-ends et jours fériés. Intervention rapide à Paris 4e et dans tout Paris.</p>
+              <a href="tel:0652238447" class="btn btn-primary" style="align-self:flex-start;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+                Appeler maintenant
+              </a>
+            </div>
+
+            <!-- Coordonnées -->
+            <div class="reveal" data-delay="1">
+              <h2 style="font-size:clamp(1.1rem,1.8vw,1.3rem);margin-bottom:20px;">Coordonnées</h2>
+              <ul class="info-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+                  <div>
+                    <span class="info-label">Téléphone</span>
+                    <span class="info-value"><a href="tel:0652238447">06 52 23 84 47</a></span>
+                  </div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+                  <div>
+                    <span class="info-label">Email</span>
+                    <span class="info-value"><a href="mailto:[EMAIL]">[EMAIL]</a></span>
+                  </div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+                  <div>
+                    <span class="info-label">Adresse</span>
+                    <span class="info-value">7 rue de la Verrerie, 75004 Paris</span>
+                  </div>
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                  <div>
+                    <span class="info-label">Disponibilité</span>
+                    <span class="info-value">24h/24 — 7j/7</span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Horaires -->
+            <div class="reveal" data-delay="2">
+              <h2 style="font-size:clamp(1.1rem,1.8vw,1.3rem);margin-bottom:20px;">Horaires d'intervention</h2>
+              <div class="hours-grid">
+                <div class="hours-item">
+                  <span class="day">Lundi</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+                <div class="hours-item">
+                  <span class="day">Mardi</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+                <div class="hours-item">
+                  <span class="day">Mercredi</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+                <div class="hours-item">
+                  <span class="day">Jeudi</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+                <div class="hours-item">
+                  <span class="day">Vendredi</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+                <div class="hours-item">
+                  <span class="day">Samedi</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+                <div class="hours-item" style="grid-column:1/-1;">
+                  <span class="day">Dimanche &amp; jours fériés</span>
+                  <span class="time accent-hours">24h/24</span>
+                </div>
+              </div>
+              <p style="margin-top:12px;font-size:.84rem;">Aucun supplément caché pour les interventions nocturnes ou le week-end — <a href="tarifs.html">voir nos tarifs</a>.</p>
+            </div>
+
+            <!-- Services liés -->
+            <div class="reveal" data-delay="3">
+              <h2 style="font-size:clamp(1.1rem,1.8vw,1.3rem);margin-bottom:16px;">Nos interventions</h2>
+              <div class="service-links">
+                <a href="nos-services.html">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  Tous nos services
+                </a>
+                <a href="debouchage-canalisation.html">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  Débouchage canalisation
+                </a>
+                <a href="debouchage-wc.html">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  WC &amp; sanitaires
+                </a>
+                <a href="hydrocurage-curage.html">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  Hydrocurage &amp; curage
+                </a>
+                <a href="urgence-24h.html">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  Urgence 24h/24
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Formulaire devis -->
+          <div class="reveal">
+            <div class="card" style="border-radius:var(--r-md);padding:clamp(28px,4vw,44px);">
+              <span class="kicker" style="margin-bottom:18px;">Devis gratuit</span>
+              <h2 style="font-size:clamp(1.3rem,2.2vw,1.7rem);margin-bottom:8px;">Demande de devis</h2>
+              <p style="margin-bottom:28px;font-size:.94rem;">Décrivez votre problème, nous vous recontactons rapidement avec un devis sans engagement.</p>
+
+              <form action="#" method="post" class="form" novalidate>
+                <div class="form-row">
+                  <div class="field">
+                    <label for="contact-nom">Nom <span aria-hidden="true" class="accent">*</span></label>
+                    <input type="text" id="contact-nom" name="nom" placeholder="Votre nom" autocomplete="family-name" required>
+                  </div>
+                  <div class="field">
+                    <label for="contact-prenom">Prénom</label>
+                    <input type="text" id="contact-prenom" name="prenom" placeholder="Votre prénom" autocomplete="given-name">
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="field">
+                    <label for="contact-tel">Téléphone <span aria-hidden="true" class="accent">*</span></label>
+                    <input type="tel" id="contact-tel" name="telephone" placeholder="06 XX XX XX XX" autocomplete="tel" required>
+                  </div>
+                  <div class="field">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" placeholder="vous@exemple.fr" autocomplete="email">
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="contact-adresse">Adresse de l'intervention</label>
+                  <input type="text" id="contact-adresse" name="adresse" placeholder="Rue, numéro, arrondissement" autocomplete="street-address">
+                </div>
+
+                <div class="field">
+                  <label for="contact-type">Type d'intervention</label>
+                  <select id="contact-type" name="type">
+                    <option value="" disabled selected>Sélectionnez un service</option>
+                    <option value="debouchage-canalisation">Débouchage canalisation</option>
+                    <option value="debouchage-wc">Débouchage WC / sanitaires</option>
+                    <option value="hydrocurage">Hydrocurage / curage</option>
+                    <option value="urgence">Urgence 24h/24</option>
+                    <option value="inspection">Inspection caméra</option>
+                    <option value="autre">Autre</option>
+                  </select>
+                </div>
+
+                <div class="field">
+                  <label for="contact-message">Décrivez votre problème <span aria-hidden="true" class="accent">*</span></label>
+                  <textarea id="contact-message" name="message" rows="5" placeholder="Décrivez la situation : type de blocage, localisation (cuisine, salle de bain, sous-sol…), urgence, etc." required></textarea>
+                </div>
+
+                <p class="form-note">Champs marqués <span class="accent">*</span> obligatoires. Réponse garantie sous 30 minutes en heures ouvrées, immédiate en cas d'urgence.</p>
+
+                <button type="submit" class="btn btn-primary btn-block">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22 11 13 2 9l20-7z" stroke-linejoin="round"/></svg>
+                  Envoyer ma demande
+                </button>
+
+                <a href="tel:0652238447" class="btn btn-ghost btn-block" style="margin-top:-4px;">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+                  Appeler directement le 06 52 23 84 47
+                </a>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <hr class="hr">
+
+    <!-- Image sobre + engagements -->
+    <section class="section section--surface">
+      <div class="container">
+        <div class="split split--rev">
+          <div class="split-media reveal">
+            <div class="img-frame img-cover">
+              <img src="assets/images/intervention.jpg" alt="Technicien Débouchage Paris en intervention, Paris 4e" width="800" height="533" loading="lazy">
+            </div>
+            <p class="img-caption">Intervention à Paris 4e — Marais</p>
+          </div>
+          <div class="reveal" data-delay="1">
+            <div class="section-head" style="margin-bottom:clamp(24px,3.5vw,40px);">
+              <span class="kicker">Nos engagements</span>
+              <h2>Pourquoi nous choisir ?</h2>
+              <p>Réactivité, transparence tarifaire et expertise technique : trois piliers qui guident chacune de nos interventions à Paris.</p>
+            </div>
+            <ul class="check">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Devis gratuit et sans engagement avant toute intervention
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Déplacement sous 30 à 60 minutes en urgence à Paris 4e
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Tarifs transparents, annoncés avant l'intervention
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Équipement professionnel (hydrocureur haute pression, caméra d'inspection)
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Travaux garantis — résultat ou intervention renouvelée
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>
+                Disponible 7j/7, nuits, week-ends et jours fériés sans majoration surprise
+              </li>
+            </ul>
+            <div style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;">
+              <a href="tel:0652238447" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+                Appeler le 06 52 23 84 47
+              </a>
+              <a href="tarifs.html" class="btn btn-ghost">Voir les tarifs</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="hr">
+
+    <!-- Réassurance -->
+    <div class="container">
+      <div class="reassure reveal">
+        <div class="reassure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div>
+            <h3>Disponible 24h/24</h3>
+            <p>Même la nuit, les week-ends et jours fériés.</p>
+          </div>
+        </div>
+        <div class="reassure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <div>
+            <h3>Paris 4e &amp; tout Paris</h3>
+            <p>Marais, Île Saint-Louis et l'ensemble des arrondissements.</p>
+          </div>
+        </div>
+        <div class="reassure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <div>
+            <h3>Devis gratuit</h3>
+            <p>Sans engagement, prix annoncé avant intervention.</p>
+          </div>
+        </div>
+        <div class="reassure-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg>
+          <div>
+            <h3>Résultat garanti</h3>
+            <p>Intervention renouvelée si le problème persiste.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Questions fréquentes</span>
+          <h2>Ce que vous demandez souvent</h2>
+          <p>Quelques réponses pour mieux préparer votre prise de contact.</p>
+        </div>
+
+        <div class="faq reveal" data-delay="1">
+          <details open>
+            <summary>Comment obtenir un devis rapidement ?</summary>
+            <p>Le moyen le plus rapide reste l'appel au <a href="tel:0652238447">06 52 23 84 47</a> : nous évaluons votre situation en quelques secondes et vous donnons une estimation immédiate. Vous pouvez aussi utiliser le formulaire ci-dessus — réponse sous 30 minutes en heures normales, immédiate pour les urgences.</p>
+          </details>
+          <details>
+            <summary>Intervenez-vous en dehors de Paris 4e ?</summary>
+            <p>Oui. Notre base est à Paris 4e (Marais), mais nous intervenons dans tout Paris — de la porte de Clignancourt au 15e arrondissement, en passant par le Marais, le Quartier Latin ou le 16e. <a href="zones-intervention.html">Voir toutes nos zones d'intervention</a>.</p>
+          </details>
+          <details>
+            <summary>Y a-t-il des frais de déplacement ou de nuit ?</summary>
+            <p>Nous pratiquons une tarification transparente : le devis inclut tous les frais. Pas de surprise à la facturation. Consultez notre <a href="tarifs.html">page tarifs</a> pour les estimations selon le type d'intervention.</p>
+          </details>
+          <details>
+            <summary>Quels problèmes pouvez-vous résoudre ?</summary>
+            <p>Tous les problèmes d'assainissement et de sanitaire : <a href="debouchage-canalisation.html">canalisation bouchée</a>, <a href="debouchage-wc.html">WC ou lavabo colmaté</a>, <a href="hydrocurage-curage.html">curage et hydrocurage</a> de colonnes, inspection caméra, odeurs d'égout, dégorgement urgence. En cas de doute, appelez le <a href="tel:0652238447">06 52 23 84 47</a> — nous diagnostiquons à distance.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA band -->
+    <section class="cta-band">
+      <div class="container">
+        <div class="cta-inner reveal">
+          <div>
+            <span class="kicker">Intervention rapide</span>
+            <h2>Un problème d'assainissement ?</h2>
+            <p>Ne laissez pas un bouchon ou une canalisation colmatée s'aggraver. Contactez-nous maintenant.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="tel:0652238447" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+              06 52 23 84 47
+            </a>
+            <a href="urgence-24h.html" class="btn btn-ghost">Urgence 24h/24</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="brand" aria-label="Débouchage Paris — accueil">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6" fill="#16181A"/><path d="M11 7v8a5 5 0 0 0 10 0V7" fill="none" stroke="#8A3B3B" stroke-width="2" stroke-linecap="round"/><path d="M16 20v5" fill="none" stroke="#FAFAF8" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="25" r="1.6" fill="#8A3B3B"/></svg>
+          <span>Débouchage Paris<small>Paris 4e · Marais</small></span>
+        </a>
+        <p>Débouchage, curage, hydrocurage et assainissement d'urgence à Paris 4e (Marais) et dans tout Paris, 24h/24.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="nos-services.html">Tous nos services</a></li>
+          <li><a href="debouchage-canalisation.html">Débouchage canalisation</a></li>
+          <li><a href="debouchage-wc.html">WC &amp; sanitaires</a></li>
+          <li><a href="hydrocurage-curage.html">Hydrocurage &amp; curage</a></li>
+          <li><a href="urgence-24h.html">Urgence 24h/24</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Informations</h4>
+        <ul>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          <li><a href="zones-intervention.html">Zones d'intervention</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>Tél. <a href="tel:0652238447">06 52 23 84 47</a></li>
+          <li>Email&nbsp;: <a href="mailto:[EMAIL]">[EMAIL]</a></li>
+          <li>7 rue de la Verrerie, 75004 Paris</li>
+          <li>Zone&nbsp;: Paris 4e &amp; tout Paris</li>
+        </ul>
+        <p class="footer-legal-id">Débouchage Paris — SIRET 928 225 127 00028</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span data-year>2026</span> Débouchage Paris. Tous droits réservés.</span>
+      <span>Responsable de publication&nbsp;: Mohamed Abdalla — <a href="mentions-legales.html">Mentions légales</a></span>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Débouchage Paris",
+    "url": "https://[DOMAINE]",
+    "image": "https://[DOMAINE]/assets/images/hero.jpg",
+    "telephone": "+33652238447",
+    "email": "[EMAIL]",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7 rue de la Verrerie",
+      "addressLocality": "Paris",
+      "postalCode": "75004",
+      "addressCountry": "FR"
+    },
+    "areaServed": "Paris",
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "priceRange": "€€"
+  }
+  </script>
+
+  <nav class="callbar" aria-label="Contact rapide">
+    <a class="cb-call" href="tel:0652238447">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z" stroke-linejoin="round"/></svg>
+      Appeler
+    </a>
+    <a class="cb-quote" href="contact.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5h16v11H8l-4 4V5z" stroke-linejoin="round"/></svg>
+      Devis
+    </a>
+  </nav>
+
+</body>
+</html>
